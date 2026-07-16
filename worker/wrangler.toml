@@ -1,0 +1,14 @@
+name = "tempemail-api"
+main = "src/worker.ts"
+compatibility_date = "2025-04-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+DEFAULT_DOMAINS = ["yunhuihui.cloud"]
+DOMAINS = ["yunhuihui.cloud"]
+JWT_SECRET = "8f7c9a2e4d6b1f3c9e8a7d5f2b4c6a1e9f0d3c7b5a8e2d6f4c9a1b7e3d5f8"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tempemail-db"
+database_id = "9cd6bcae-2062-4639-b34e-59eff7d70ffe"
