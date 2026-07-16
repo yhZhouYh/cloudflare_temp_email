@@ -4,6 +4,8 @@ compatibility_date = "2025-04-01"
 compatibility_flags = ["nodejs_compat"]
 
 [vars]
+ENABLE_USER_CREATE_EMAIL = true
+DISABLE_ANONYMOUS_USER_CREATE_EMAIL = false
 DEFAULT_DOMAINS = ["yunhuihui.cloud"]
 DOMAINS = ["yunhuihui.cloud"]
 JWT_SECRET = "8f7c9a2e4d6b1f3c9e8a7d5f2b4c6a1e9f0d3c7b5a8e2d6f4c9a1b7e3d5f8"
